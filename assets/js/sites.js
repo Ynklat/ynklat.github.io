@@ -44,10 +44,10 @@
         tagEn: "Live · Fullscreen",
         desc: "自适应全屏的实时动态壁纸收藏，点击方框即刻无闪沉浸。",
         descEn: "Responsive fullscreen live wallpapers that expand smoothly without a flash.",
-        pathLabel: "/Wallpaper",
+        pathLabel: "/wallpaper",
         action: "浏览壁纸 →",
         actionEn: "Explore →",
-        href: siteHref("Wallpaper"),
+        href: siteHref("wallpaper"),
         tone: "pink",
         featured: false,
         icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="m20.5 15.5-4.3-4.3a1.5 1.5 0 0 0-2.1 0L7.5 17.8"/></svg>'
