@@ -25,12 +25,12 @@
   window.HUB_CONFIG = {
     sites: [
       {
-        title: "Ynklat's Newsroom",
+        title: "Newsroom",
         tag: "博客 · 文章",
         tagEn: "Blog · Notes",
         desc: "记录学习、生活、随笔，还有一些随手做出来的好玩互动。",
         descEn: "Writing on study, everyday life, essays, and playful interactive experiments.",
-        pathLabel: "/Newsroom",
+        pathLabel: "/newsroom",
         action: "进入站点 →",
         actionEn: "Visit site →",
         href: siteHref("newsroom"),

@@ -384,7 +384,7 @@
     var globalBudget = isMobile ? 560 : 1400;
     var perElCap = Math.max(80, Math.floor(globalBudget / Math.max(1, targets.length)));
 
-    var heightEls = Array.prototype.slice.call(document.querySelectorAll(".hero, .site-card"));
+    var heightEls = Array.prototype.slice.call(document.querySelectorAll(".hero, .lead, .site-card"));
     var beforeHeights = heightEls.map(function (el) {
       return { el: el, h: el.getBoundingClientRect().height };
     });
@@ -480,11 +480,11 @@
       }
     }
     if (window.scrollY !== savedScrollY) scrollToInstant(savedScrollY);
+    if (lockedEarly.length) void document.body.offsetHeight;
 
     for (var hi = 0; hi < lockedEarly.length; hi++) {
       (function (entry) {
         var node = entry.el;
-        void node.offsetHeight;
         node.style.transition = "height 660ms cubic-bezier(0.22, 1, 0.36, 1)";
         node.style.height = entry.newH + "px";
         var cleaned = false;
@@ -499,6 +499,7 @@
         langMorphHeightTimers.push(function () { window.clearTimeout(tid); cleanup(); });
       })(lockedEarly[hi]);
     }
+
 
     langMorphActiveEls = morphEls;
     for (var m = 0; m < morphEls.length; m++) hideMorphTarget(morphEls[m]);

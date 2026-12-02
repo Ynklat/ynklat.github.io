@@ -25,7 +25,7 @@
     en: {
       skip: "Skip to sites",
       "hero.title": 'Hi, I\'m <span class="hl">Ynklat</span>.',
-      "hero.lead": "Gathering written notes, flowing light, and handy little web tools in one soft mist.",
+      "hero.lead": "Notes, flowing light, and handy web tools in one soft mist.",
       "section.sites": "Sites & Projects"
     }
   };
